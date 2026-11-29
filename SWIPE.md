@@ -100,3 +100,35 @@ Hashtags seen: #universalcredit #personalfinanceuk #moneysavingtips #savingmoney
 
 Week of 23 Nov reels: Mon Help to Save (patterns 13 + 4), Wed minimum wage then vs now (patterns 14 + 3 + 6), Fri 52-week challenge (patterns 12 + 2 + 6).
 Audio: SocialPilot 17-25 Nov. Calm non-festive picks: "November" (Past Day), "Coming Up Roses" (Harry Styles), "Time" (Pink Floyd). "Christmas Market" (Eoneun) is the soft instrumental but festive, so hold it for December.
+
+## Scan 2026-11-29 (vidIQ outliers since 15 Nov 2026)
+
+| Account | Views | vs their median | Format | Hook shape |
+|---|---|---|---|---|
+| @food_waste_inspector_ (UK) | 195K | 51x | Compilation of shoppers venting | Cost of living / grocery prices, direct question to a politician |
+| @officialillumine (UK) | 91K | 65x | Talking head + screen recording, steps | "How to recycle X for money" (money back from something you already bin) |
+| @southcoastmum_ (UK) | 135K | 27x | Talking head series opener | "30 days of Christmas on a budget" |
+| @financewithafshin (UK) | 219K | 18x | Two-character skit | "Living on minimum wage in the UK" (still climbing) |
+| @itvmlshow | 1.1M | 16x | Studio presenter + graph | Energy price cap news: "should you fix?" |
+| @jamiesfinance (UK) | 177K | 13x | Talking head + cards as props | "3 UK banks I would leave in 2026 and why" |
+| @this.mum.cooks (UK) | 126K | 4.7x | B-roll + voiceover, price maths | "62% price increase": loose onions vs bagged, per-unit maths |
+| @airiczz (UK) | 97K | 3.6x | Talking head listicle + app screenshots | "Things you should never pay full price for" |
+| @bbclondon / @bbcnews | 314K / 1.6M | 2-3x | Expert talking head | Christmas overspend debt; Martin Lewis winter energy tips |
+| @clearthinkingclub (UK, TT) | 362K | 4.6x | 5s static white text list, music, looped | "Pick your 2027 no-spend challenge" |
+| @tamekafinance (UK, TT) | 50K | 109x | Static text over creator, trending song | "I was today years old" Help to Save (still running) |
+| @abbidianelewis (UK, TT) | 73K | 157x | Confessional talking head | "Stop paying your bills?" (provocative question) |
+| @britishlife06 (UK, TT) | 86K | 4x | Stock b-roll + voiceover | Discounts if you claim UC, PIP or Carer's Allowance |
+
+## New patterns (29 Nov)
+
+17. **Energy price cap news.** Ofgem's 26% rise for 1 Jan to 31 Mar 2027 (announced 25 Nov) is the biggest UK money story; "should you fix?" and winter warmth tips are pulling millions. Translate to actions.
+18. **Supermarket price maths.** Loose vs bagged, per-unit price shocks. Shoppers love a calculation they can check on the shelf.
+19. **Christmas without the January hangover.** Overspend-to-debt framing ("one day vs months of payments") and Christmas-on-a-budget series are rising. December lane is open.
+20. **2027 challenges.** No-spend / savings challenge pick-lists for the new year are looping hard. Use from mid-December.
+21. **"Never pay full price for" / "banks I'd leave"** listicles with a judgement in the hook keep working.
+
+Keywords: energy price cap, Ofgem, fix your tariff, meter reading, price per kg, unit price, loose vs packaged, Christmas on a budget, no-spend challenge 2027, cost of living
+Hashtags seen: #costofliving #costoflivingcrisisuk #moneysavingtips #ukmoney #energyprices #familybudget #nospendchallenge #savingschallenge #universalcredit #personalfinanceuk
+
+Week of 30 Nov reels: Mon energy cap +26% (patterns 17 + 9 + 2 + 6), Wed per kg price check (patterns 18 + 4 + 6), Fri 5 Christmas rules (patterns 19 + 2 + 11-style numbered ask).
+Audio: SocialPilot still shows 17-25 Nov; SocialBee 26 Nov list used. Picks: "Golden hour (piano instrumental)" (Chilled Pig), "A Sprinkle of Happiness" (Asa Palette Cafe), and for Friday 4 Dec "Christmas Market" (Eoneun), now in December.
